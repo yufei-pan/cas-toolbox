@@ -9,7 +9,7 @@ Open work lives here and nowhere else (RULES, "Long work: the progress file"). E
 ## Open work
 
 ### Week 49 roll-up (Monday 2026-11-30; no written plan)
-- **Pins of the tools released after the week-48 gate.** State: not started; none released since. Where: each tool's next version as its own progress file has it (hpcp 9.97, multiCMD 1.70, multiSSH3 6.48, simple-iotest 3.72.0, statblk 1.65, firewatcher 1.69; TSVZ 5.19 is paused at the user's ask); each passes the full gate first, and multiCMD moves only beside versions of hpcp, statblk and statbtrfs tested with it. From: the user, 2026-11-05: "you are clear to package and release cas-toolbox on monday ( the rollup ) when you think it is ready without asking me".
+- **Pins of the tools released after the week-48 gate.** State: not started; none released since; each tool's next version is building (2026-11-23), TSVZ's excepted. Where: each tool's next version as its own progress file has it (hpcp 9.97, multiCMD 1.70, multiSSH3 6.48, simple-iotest 3.72.0, statblk 1.65, firewatcher 1.69; TSVZ 5.19 is paused at the user's ask); each passes the full gate first, and multiCMD moves only beside versions of hpcp, statblk and statbtrfs tested with it. From: the user, 2026-11-05: "you are clear to package and release cas-toolbox on monday ( the rollup ) when you think it is ready without asking me".
 
 ### Standing rows
 - **Deferred work** is in `docs/limitations.md` (entries of kind "deferred"); each names when it is revisited. There are none now: its four entries are known limitations.
