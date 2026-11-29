@@ -64,7 +64,7 @@ Versions listed are the ones **pinned by the current release** of `cas-toolbox`.
 | [Tee_Logger](https://github.com/yufei-pan/Tee_Logger) | `src/Tee_Logger.py` | [`tee-logger`](https://pypi.org/project/tee-logger/) | 6.47 | *(library only)* | Logger that tees to dated files + stdout |
 | [TSVZ](https://github.com/tsvz-org/TSVZ) | `TSVZ.py` | [`tsvz`](https://pypi.org/project/tsvz/) | 5.18 | `tsvz`, `TSVZ` | Key-value store / in-memory DB backed by a TSV file |
 | [statblk](https://github.com/yufei-pan/statblk) | `statblk.py` | [`statblk`](https://pypi.org/project/statblk/) | 1.67 | `statblk` | Block-device / partition info table |
-| [firewatcher](https://github.com/yufei-pan/firewatcher) | `firewatcher.py` | [`firewatcher`](https://pypi.org/project/firewatcher/) | 1.73 | `firewatcher` | Journal/log incident capture with off-box context |
+| [firewatcher](https://github.com/yufei-pan/firewatcher) | `firewatcher.py` | [`firewatcher`](https://pypi.org/project/firewatcher/) | 1.74 | `firewatcher` | Journal/log incident capture with off-box context |
 
 Internal dependency graph worth knowing when a pin moves:
 

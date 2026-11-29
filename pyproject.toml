@@ -18,7 +18,7 @@ dependencies = [
     "tee-logger==6.47",
     "tsvz==5.18",
     "statblk==1.67",
-    "firewatcher==1.73",
+    "firewatcher==1.74",
 ]
 authors = [
     { name = "Yufei Pan", email = "pan@zopyr.us" }
