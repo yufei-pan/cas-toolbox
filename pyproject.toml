@@ -5,20 +5,20 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cas-toolbox"
-version = "2026.49.1"
+version = "2026.50.1"
 description = "Cluster Automation Scripts Toolbox"
 readme = "README.md"
 requires-python = ">=3.6"
 dependencies = [
-    "hpcp==9.97",
-    "multicmd==1.70",
-    "multissh3==6.49",
+    "hpcp==10.01",
+    "multicmd==1.79",
+    "multissh3==6.50",
     "simple-iotest==3.72.0",
-    "statbtrfs==0.46",
-    "tee-logger==6.47",
+    "statbtrfs==0.51",
+    "tee-logger==6.51",
     "tsvz==5.18",
-    "statblk==1.67",
-    "firewatcher==1.74",
+    "statblk==1.68",
+    "firewatcher==1.75",
 ]
 authors = [
     { name = "Yufei Pan", email = "pan@zopyr.us" }
