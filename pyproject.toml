@@ -12,7 +12,7 @@ requires-python = ">=3.6"
 dependencies = [
     "hpcp==10.01",
     "multicmd==1.79",
-    "multissh3==6.50",
+    "multissh3==6.51",
     "simple-iotest==3.72.0",
     "statbtrfs==0.51",
     "tee-logger==6.51",
