@@ -8,7 +8,7 @@ resolution-markers = [
 
 [[package]]
 name = "cas-toolbox"
-version = "2026.49.2"
+version = "2026.49.3"
 source = { editable = "." }
 dependencies = [
     { name = "firewatcher" },
@@ -24,45 +24,45 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "firewatcher", specifier = "==1.74" },
-    { name = "hpcp", specifier = "==9.97" },
-    { name = "multicmd", specifier = "==1.70" },
+    { name = "firewatcher", specifier = "==1.75" },
+    { name = "hpcp", specifier = "==10.1" },
+    { name = "multicmd", specifier = "==1.79" },
     { name = "multissh3", specifier = "==6.51" },
     { name = "simple-iotest", specifier = "==3.72.0" },
-    { name = "statblk", specifier = "==1.67" },
-    { name = "statbtrfs", specifier = "==0.46" },
-    { name = "tee-logger", specifier = "==6.47" },
+    { name = "statblk", specifier = "==1.68" },
+    { name = "statbtrfs", specifier = "==0.53" },
+    { name = "tee-logger", specifier = "==6.51" },
     { name = "tsvz", specifier = "==5.18" },
 ]
 
 [[package]]
 name = "firewatcher"
-version = "1.74"
+version = "1.75"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c3/12/ea7aba50a34c84f80c2192b961a506300747ad05183d79edab9790baeddd/firewatcher-1.74.tar.gz", hash = "sha256:9fd2f07c2f9c43f4e007fbac8c6811deb9caeb8ba3e6af6d6d18a47746b7934a", size = 244683, upload-time = "2026-11-29T10:53:03.909Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/93/28/7f06bb658f376c3b283c5057be443f4af5229bc5a8e60c20106e27233e6c/firewatcher-1.75.tar.gz", hash = "sha256:d1b7e7f8ef8f4ff336a75a21b16cb65d80886a9efde07808dad21a5264dc197d", size = 258088, upload-time = "2026-11-30T23:26:06.954Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6a/b3/93b8f201449798a6c0aa13cd309cdc2d9a280e53eb88ae946bc4eaf8f409/firewatcher-1.74-py3-none-any.whl", hash = "sha256:cf7b90f89aa21aeadb64422f56de765bc4d63fc56cd36e18696d7f4af84f6f2b", size = 85846, upload-time = "2026-11-29T10:53:02.674Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/7f/a387ef0cd58393dcda694602887a9a4d717948ac11878517939897de728f/firewatcher-1.75-py3-none-any.whl", hash = "sha256:756dda520b65bc0697920e545c7a4db70151f4dd417eae9ff42c2b8e8bf31661", size = 88618, upload-time = "2026-11-30T23:26:05.68Z" },
 ]
 
 [[package]]
 name = "hpcp"
-version = "9.97"
+version = "10.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "xxhash", marker = "python_full_version >= '3.7'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/85/38/a9a6313047707bb01a91d89c074719fb01a1c18130c9f07d0b77a7ba1dca/hpcp-9.97.tar.gz", hash = "sha256:9891f460f1e786ed0f9d1f2d6631b26342cda43f51d4f678922a5b8f0616eed5", size = 913999, upload-time = "2026-11-23T22:23:22.867Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/f9/e5280a94e6c48fb94c1c191428a34e6857a0732e50eb8f18fec2400ad974/hpcp-10.1.tar.gz", hash = "sha256:5e35f6ac32383f4ae4dd352a4c1a46ba3a62fd61cd781efccdb7c8ea8d7d30f7", size = 975431, upload-time = "2026-11-30T15:40:47.24Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/2d/df225bbf427386acd1445835b790ac242f4cfe9b961e7ada92d2ca1a244b/hpcp-9.97-py3-none-any.whl", hash = "sha256:5223caeff87d25b4310a2c20cd8e8fba4e4beda75f1fa07bb96117fd92a27ed4", size = 351672, upload-time = "2026-11-23T22:23:21.368Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/1b/c99e90b71e98164397f6da32184eaf19c9259dac3a5b6a08fec860ae0bb6/hpcp-10.1-py3-none-any.whl", hash = "sha256:9c6d3fd9720a334433a5c8e534f6138c628ae740565fc0d0b5477d37e79f1b91", size = 366098, upload-time = "2026-11-30T15:40:46.072Z" },
 ]
 
 [[package]]
 name = "multicmd"
-version = "1.70"
+version = "1.79"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/47/8b/6a6f78828f26f6ac15131449b2c1dd5c1af25b1dee742ca8b1e68f392322/multicmd-1.70.tar.gz", hash = "sha256:1de3336ae54986724639d0fb829e14cd98b528acde3e24e1dc1688d760922594", size = 236330, upload-time = "2026-11-23T17:37:09.098Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/92/cb/2284bc10b3b7c6e3631e96e9d68dcc556a71278bd827b41ab841cad974bf/multicmd-1.79.tar.gz", hash = "sha256:84f26dff29bf9750d4a34fb326c41dca9e121cc86d284c21defd211535c45944", size = 275844, upload-time = "2026-12-01T07:48:15.25Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e2/79/193b403ed8745bc7468ab26458543ad61bd1401b0c3a5a4180a96d5720e1/multicmd-1.70-py3-none-any.whl", hash = "sha256:44b4422de75ff96ec23ef090652a0bdd646241e81f76b43f3bfba5fb27bd1755", size = 90790, upload-time = "2026-11-23T17:37:07.986Z" },
+    { url = "https://files.pythonhosted.org/packages/64/74/22f6a0cbb1a0f10840c560e2f3180e9ef353575c2a0d532978cc5092afc5/multicmd-1.79-py3-none-any.whl", hash = "sha256:09e05051f5413660c43f09cf52a01b488b2faa115746fe2252f578e3603129fd", size = 100410, upload-time = "2026-12-01T07:48:14.142Z" },
 ]
 
 [[package]]
@@ -88,29 +88,29 @@ wheels = [
 
 [[package]]
 name = "statblk"
-version = "1.67"
+version = "1.68"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/01/c2/7117fecbbbaeca90d4b26b45df781a07e5ea1bab9a641944808128f25419/statblk-1.67.tar.gz", hash = "sha256:d70f4d4356ac600f36c9e1bf29a2f66fcd7009656ab8ed51d39976bee8215654", size = 134505, upload-time = "2026-11-25T11:32:21.477Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/cb/e3da7c2af7fa8897f334036c8f34c2ba49c58e9ff20a194f67cdb4e1e17a/statblk-1.68.tar.gz", hash = "sha256:c4ef02f6ef0b5fee00ccd52a454d20f48370b1e75820b1349a17c7949c57d964", size = 141174, upload-time = "2026-11-30T16:57:28.474Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3d/6c/3d8a6f3db6c9d12849da07a7966646837e6054576d9eb2eb339eda7a8824/statblk-1.67-py3-none-any.whl", hash = "sha256:bb1fbb2ca696fd6c4fe6d7cfdf4c96a572da6285baf9d03d3282a41443caba0e", size = 69615, upload-time = "2026-11-25T11:32:20.487Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/d8/dd68dcbc25350e6940f51d553cb9e8ebf13883cd87717a4c95362050d519/statblk-1.68-py3-none-any.whl", hash = "sha256:bc283d021a8c6e7c0b165bac22750eede3b09ae89e32d1f693ce7c813c3f24c6", size = 71498, upload-time = "2026-11-30T16:57:27.279Z" },
 ]
 
 [[package]]
 name = "statbtrfs"
-version = "0.46"
+version = "0.53"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9b/18/965bb5c4594c33ad3f85829fd556132ab0e5c35107925cd427e5a24f50db/statbtrfs-0.46.tar.gz", hash = "sha256:d0a7899ff406bc84397eb09f415c0118c9fb5530f214f72fb6f6cec1db0fd89e", size = 86190, upload-time = "2026-11-26T09:05:17.694Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c9/16/07b4c6c812e9427bc19fb6077cf1bf6b200aa3dcd186ab16494149d32e82/statbtrfs-0.53.tar.gz", hash = "sha256:7c7bec2f2f181ef31a33eda39f8db7d9d4cf8149a9d42bc83ebc1522d9a9758b", size = 138213, upload-time = "2026-12-02T22:35:47.703Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/53/bb/94faabd832fa0f759ad9ca1aee7faaee516d7965e96c1a129df0a9d65aea/statbtrfs-0.46-py3-none-any.whl", hash = "sha256:d2fcaedee33b07e14eeba628d6424ea54665a80ac5bc1a5c7b194b49840cbb2f", size = 57939, upload-time = "2026-11-26T09:05:16.701Z" },
+    { url = "https://files.pythonhosted.org/packages/68/b7/627f4bd733c4e2a00269f531e49de7660b7a7c61f76e26bccecb971971e0/statbtrfs-0.53-py3-none-any.whl", hash = "sha256:265bf001dba6f5b85e3a5e7377ed0e2ea5d9d9cb5a5d57d4b0bc14c3424ebce5", size = 70502, upload-time = "2026-12-02T22:35:46.738Z" },
 ]
 
 [[package]]
 name = "tee-logger"
-version = "6.47"
+version = "6.51"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/bf/68/6b67bddb2e84a9e35a4841ec583421634dce06e17fe68a11d893fe926dfc/tee_logger-6.47.tar.gz", hash = "sha256:60dc3b07239e01d9e345c7720f8fba5aefbe9c6e436e7bcbd5f9c3274600d72b", size = 68563, upload-time = "2026-11-23T23:11:39.275Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/6d/4306c06b368bb71187e90ab3065af9c3944335641204965c61a192317616/tee_logger-6.51.tar.gz", hash = "sha256:3cb9f267678302b41fec99cc9ad4fa431945c556673e57e99a33dc5e3cbe0709", size = 84875, upload-time = "2026-11-30T22:30:46.184Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/50/5f/2522b9699ac0eab9a37efdf6ae4f3ef17e45164c462253449a4cdec571dc/tee_logger-6.47-py3-none-any.whl", hash = "sha256:8f02fb6655544c4d30b269b32050fe0470019edc892ab27705cdebf61a37255c", size = 38529, upload-time = "2026-11-23T23:11:38.422Z" },
+    { url = "https://files.pythonhosted.org/packages/c9/6d/f51a28cd0b5409f4cae6ae331799bb1ceb6c46b068f77db5c90329d7c4c6/tee_logger-6.51-py3-none-any.whl", hash = "sha256:abf29d6b280ef11a656e2fe8de87b651e038a23de37f227c9739b97955898352", size = 42748, upload-time = "2026-11-30T22:30:45.311Z" },
 ]
 
 [[package]]
