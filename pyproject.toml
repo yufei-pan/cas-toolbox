@@ -5,17 +5,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cas-toolbox"
-version = "2026.49.3"
+version = "2026.50.1"
 description = "Cluster Automation Scripts Toolbox"
 readme = "README.md"
 requires-python = ">=3.6"
 dependencies = [
-    "hpcp==10.01",
+    "hpcp==10.04",
     "multicmd==1.79",
-    "multissh3==6.51",
+    "multissh3==6.55",
     "simple-iotest==3.72.0",
     "statbtrfs==0.53",
-    "tee-logger==6.51",
+    "tee-logger==6.53",
     "tsvz==5.18",
     "statblk==1.68",
     "firewatcher==1.75",
