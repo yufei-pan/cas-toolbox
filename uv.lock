@@ -8,7 +8,7 @@ resolution-markers = [
 
 [[package]]
 name = "cas-toolbox"
-version = "2026.49.3"
+version = "2026.50.1"
 source = { editable = "." }
 dependencies = [
     { name = "firewatcher" },
@@ -25,14 +25,14 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "firewatcher", specifier = "==1.75" },
-    { name = "hpcp", specifier = "==10.1" },
+    { name = "hpcp", specifier = "==10.4" },
     { name = "multicmd", specifier = "==1.79" },
-    { name = "multissh3", specifier = "==6.51" },
+    { name = "multissh3", specifier = "==6.59" },
     { name = "simple-iotest", specifier = "==3.72.0" },
     { name = "statblk", specifier = "==1.68" },
     { name = "statbtrfs", specifier = "==0.53" },
-    { name = "tee-logger", specifier = "==6.51" },
-    { name = "tsvz", specifier = "==5.18" },
+    { name = "tee-logger", specifier = "==6.53" },
+    { name = "tsvz", specifier = "==5.19" },
 ]
 
 [[package]]
@@ -46,14 +46,14 @@ wheels = [
 
 [[package]]
 name = "hpcp"
-version = "10.1"
+version = "10.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "xxhash", marker = "python_full_version >= '3.7'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/f9/e5280a94e6c48fb94c1c191428a34e6857a0732e50eb8f18fec2400ad974/hpcp-10.1.tar.gz", hash = "sha256:5e35f6ac32383f4ae4dd352a4c1a46ba3a62fd61cd781efccdb7c8ea8d7d30f7", size = 975431, upload-time = "2026-11-30T15:40:47.24Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/19/a2/88481e0efe46ea08f761730631acce0a3d57a980099ea61379d2a35ff382/hpcp-10.4.tar.gz", hash = "sha256:9ac89d1e3dfb2be00b3331f17771a907baf42f22ae6960dbb3d69d2d7fddecf5", size = 996813, upload-time = "2026-12-04T14:32:56.321Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b5/1b/c99e90b71e98164397f6da32184eaf19c9259dac3a5b6a08fec860ae0bb6/hpcp-10.1-py3-none-any.whl", hash = "sha256:9c6d3fd9720a334433a5c8e534f6138c628ae740565fc0d0b5477d37e79f1b91", size = 366098, upload-time = "2026-11-30T15:40:46.072Z" },
+    { url = "https://files.pythonhosted.org/packages/44/bc/627409ae361be88e674e9d291f166460d06482c0d302ef45e82e94abf19c/hpcp-10.4-py3-none-any.whl", hash = "sha256:9fad88314054f6cffb6d17aa4bc2825e81a3fbeee9b20be0fdc5e8b4b4f65df6", size = 370696, upload-time = "2026-12-04T14:32:55.036Z" },
 ]
 
 [[package]]
@@ -67,11 +67,11 @@ wheels = [
 
 [[package]]
 name = "multissh3"
-version = "6.51"
+version = "6.59"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/28/8e/7ecfc86e270d8e97d5dc1c78678b3668e50a98e06b0ecd4a1bee487a637b/multissh3-6.51.tar.gz", hash = "sha256:ef47e724d08cc91afe1cf1554cf650755839020349df31d0d28bd9528c5f1e16", size = 876975, upload-time = "2026-12-01T22:10:54.174Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e7/7f/ece8db3a15d38ea1416c94cef423ec0d8b9940c160e8383d387c46bad069/multissh3-6.59.tar.gz", hash = "sha256:d6779fa058da5f450b8c3219c4c8807e80fcc92e7ed645ac49c8f7f036cf7881", size = 985626, upload-time = "2026-12-07T05:04:40.584Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/99/47/177e1c41bf48a599dca1ecefbd4f79cb208ba5c894f73cdbae4398fdb78a/multissh3-6.51-py3-none-any.whl", hash = "sha256:41cd7ab0a1977e5a16395b89a201c13e8bafc17a2c08de4f78aacae3345825cc", size = 331315, upload-time = "2026-12-01T22:10:52.765Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/c7/a5ac7133814d704856e14a73355cfbbf60b04d11c0686412faa49214ec5c/multissh3-6.59-py3-none-any.whl", hash = "sha256:58606588a86249e1ed03d78230bae35b65a45c1b876130a98ff24bb2835c9dd8", size = 354788, upload-time = "2026-12-07T05:04:39.154Z" },
 ]
 
 [[package]]
@@ -106,20 +106,20 @@ wheels = [
 
 [[package]]
 name = "tee-logger"
-version = "6.51"
+version = "6.53"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/31/6d/4306c06b368bb71187e90ab3065af9c3944335641204965c61a192317616/tee_logger-6.51.tar.gz", hash = "sha256:3cb9f267678302b41fec99cc9ad4fa431945c556673e57e99a33dc5e3cbe0709", size = 84875, upload-time = "2026-11-30T22:30:46.184Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/8b/143a0082bc0c51b384fcc267bded80084089e4aa5ce973483cf28bc9fc90/tee_logger-6.53.tar.gz", hash = "sha256:ba2fe0f293a1fb3afc55caf78b0304fd9db1ae467313db981536395761f49a8c", size = 96664, upload-time = "2026-12-04T10:59:35.286Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c9/6d/f51a28cd0b5409f4cae6ae331799bb1ceb6c46b068f77db5c90329d7c4c6/tee_logger-6.51-py3-none-any.whl", hash = "sha256:abf29d6b280ef11a656e2fe8de87b651e038a23de37f227c9739b97955898352", size = 42748, upload-time = "2026-11-30T22:30:45.311Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/9d/db43185f43d0dae1c3c197da83082491a6d39fad5cf230409b533939df18/tee_logger-6.53-py3-none-any.whl", hash = "sha256:8a9f62f64f165f233f0f3708359146be8a15cfaa3150845f9488f566b929394f", size = 46034, upload-time = "2026-12-04T10:59:34.273Z" },
 ]
 
 [[package]]
 name = "tsvz"
-version = "5.18"
+version = "5.19"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3f/15/0913af5335802261d8c560c8ca39869ab5851985469bfccac0d98f9eaefe/tsvz-5.18.tar.gz", hash = "sha256:2cc151332f6e01fb9aafe2f452c0707e891f9682333a4db866ebff43291ea7de", size = 347603, upload-time = "2026-11-14T22:20:16.879Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fc/b3/c7fe5df8d060b42bb61ec0bac3a24764b270bed54d2d0f6f629973cadd4c/tsvz-5.19.tar.gz", hash = "sha256:5347c9d1c57f709c3a08f1ae8ce290e1480e68db55dfee7d808cb7f180a73722", size = 349059, upload-time = "2026-12-07T02:03:19.641Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e5/7f/7f9ff7e30f09c190012c667c1083bafb779508d4faa34d48bcd74225bdac/tsvz-5.18-py3-none-any.whl", hash = "sha256:08c870852bbf3ab03c2de56d1969d904be0082e02d68843bd18e0d3b255ae3cb", size = 233907, upload-time = "2026-11-14T22:20:15.405Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/53/64cd31332dccd181f014a167bb6e81be3c4413c8dfcd79a26a496eb59a09/tsvz-5.19-py3-none-any.whl", hash = "sha256:af19aaa6ecbaca267b9e423dbec251e08d2a113ab916e1259e2150889d4bceb2", size = 234578, upload-time = "2026-12-07T02:03:18.259Z" },
 ]
 
 [[package]]
