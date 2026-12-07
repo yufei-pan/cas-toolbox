@@ -32,7 +32,7 @@ requires-dist = [
     { name = "statblk", specifier = "==1.68" },
     { name = "statbtrfs", specifier = "==0.53" },
     { name = "tee-logger", specifier = "==6.53" },
-    { name = "tsvz", specifier = "==5.18" },
+    { name = "tsvz", specifier = "==5.19" },
 ]
 
 [[package]]
@@ -115,11 +115,11 @@ wheels = [
 
 [[package]]
 name = "tsvz"
-version = "5.18"
+version = "5.19"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3f/15/0913af5335802261d8c560c8ca39869ab5851985469bfccac0d98f9eaefe/tsvz-5.18.tar.gz", hash = "sha256:2cc151332f6e01fb9aafe2f452c0707e891f9682333a4db866ebff43291ea7de", size = 347603, upload-time = "2026-11-14T22:20:16.879Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fc/b3/c7fe5df8d060b42bb61ec0bac3a24764b270bed54d2d0f6f629973cadd4c/tsvz-5.19.tar.gz", hash = "sha256:5347c9d1c57f709c3a08f1ae8ce290e1480e68db55dfee7d808cb7f180a73722", size = 349059, upload-time = "2026-12-07T02:03:19.641Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e5/7f/7f9ff7e30f09c190012c667c1083bafb779508d4faa34d48bcd74225bdac/tsvz-5.18-py3-none-any.whl", hash = "sha256:08c870852bbf3ab03c2de56d1969d904be0082e02d68843bd18e0d3b255ae3cb", size = 233907, upload-time = "2026-11-14T22:20:15.405Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/53/64cd31332dccd181f014a167bb6e81be3c4413c8dfcd79a26a496eb59a09/tsvz-5.19-py3-none-any.whl", hash = "sha256:af19aaa6ecbaca267b9e423dbec251e08d2a113ab916e1259e2150889d4bceb2", size = 234578, upload-time = "2026-12-07T02:03:18.259Z" },
 ]
 
 [[package]]
