@@ -8,7 +8,7 @@ resolution-markers = [
 
 [[package]]
 name = "cas-toolbox"
-version = "2026.50.1"
+version = "2026.51.1"
 source = { editable = "." }
 dependencies = [
     { name = "firewatcher" },
@@ -26,8 +26,8 @@ dependencies = [
 requires-dist = [
     { name = "firewatcher", specifier = "==1.75" },
     { name = "hpcp", specifier = "==10.4" },
-    { name = "multicmd", specifier = "==1.79" },
-    { name = "multissh3", specifier = "==6.59" },
+    { name = "multicmd", specifier = "==1.80" },
+    { name = "multissh3", specifier = "==6.67" },
     { name = "simple-iotest", specifier = "==3.72.0" },
     { name = "statblk", specifier = "==1.68" },
     { name = "statbtrfs", specifier = "==0.53" },
@@ -58,20 +58,20 @@ wheels = [
 
 [[package]]
 name = "multicmd"
-version = "1.79"
+version = "1.80"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/92/cb/2284bc10b3b7c6e3631e96e9d68dcc556a71278bd827b41ab841cad974bf/multicmd-1.79.tar.gz", hash = "sha256:84f26dff29bf9750d4a34fb326c41dca9e121cc86d284c21defd211535c45944", size = 275844, upload-time = "2026-12-01T07:48:15.25Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3c/7f/4e028a19bb786bab9e40ccf5b31428e59114329b33d446d590df5ecb6e3a/multicmd-1.80.tar.gz", hash = "sha256:f01bd74106aca7776acf71c37d2390d8010231f4f208924bd46a3b0709e52001", size = 286280, upload-time = "2026-12-13T09:25:06.172Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/64/74/22f6a0cbb1a0f10840c560e2f3180e9ef353575c2a0d532978cc5092afc5/multicmd-1.79-py3-none-any.whl", hash = "sha256:09e05051f5413660c43f09cf52a01b488b2faa115746fe2252f578e3603129fd", size = 100410, upload-time = "2026-12-01T07:48:14.142Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/1c/494a95bd145716bff8c3c99f243580dcaaf53cd34d8459d76811c8614c35/multicmd-1.80-py3-none-any.whl", hash = "sha256:48e98e424929222c4234b4f3003c5d41f8acbcdc815d4717d36abed82da6ed74", size = 103262, upload-time = "2026-12-13T09:25:04.958Z" },
 ]
 
 [[package]]
 name = "multissh3"
-version = "6.59"
+version = "6.67"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e7/7f/ece8db3a15d38ea1416c94cef423ec0d8b9940c160e8383d387c46bad069/multissh3-6.59.tar.gz", hash = "sha256:d6779fa058da5f450b8c3219c4c8807e80fcc92e7ed645ac49c8f7f036cf7881", size = 985626, upload-time = "2026-12-07T05:04:40.584Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/57/a7d65838215074af5b904440dc41e089c2b9ab533dc2282c2c182e7ac0e3/multissh3-6.67.tar.gz", hash = "sha256:5f5a9905f3edc746a8b717a2df88dd17a9b956b7a0771e415c3a6d158be09afa", size = 1041928, upload-time = "2026-12-13T06:00:21.811Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d8/c7/a5ac7133814d704856e14a73355cfbbf60b04d11c0686412faa49214ec5c/multissh3-6.59-py3-none-any.whl", hash = "sha256:58606588a86249e1ed03d78230bae35b65a45c1b876130a98ff24bb2835c9dd8", size = 354788, upload-time = "2026-12-07T05:04:39.154Z" },
+    { url = "https://files.pythonhosted.org/packages/17/69/68dc04b22fd9ca427aee44aa661a2c09f2046072ec3dee0b34f8dc4c16b2/multissh3-6.67-py3-none-any.whl", hash = "sha256:a0f64e25ed762f5e53b60f8301f12d0eb8b0ff7d49de78ace6e072e654786d94", size = 368219, upload-time = "2026-12-13T06:00:19.906Z" },
 ]
 
 [[package]]
