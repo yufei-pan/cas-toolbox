@@ -16,6 +16,13 @@ Approved known limitations and deferrals. Reviewers: read this first, and don't 
 - Revisit when: someone hits it.
 - Approved: 2026-11-06, the user chose "Known limitation (Recommended)".
 
+### On a Mac, `pip` needs a second run to upgrade or uninstall
+- Kind: known limitation
+- What the operator sees: On a Mac's usual disk, `pip install -U cas-toolbox` (or `multissh3`, `tsvz`) ends with `OSError: [Errno 2] No such file or directory: .../bin/tsvz` (or `bin/multissh3`): the old version stays recorded and its commands are gone. The same command run again goes through (with several of the tools in one command it can take three runs); `pip uninstall` stops the same way. `uv` upgrades at the first run. Measured with pip 26.2 and 21.2, from tsvz 5.19, multissh3 6.74 and cas-toolbox 2026.51.1 on.
+- Why: the packages install `tsvz` and `TSVZ`, `multissh3` and `multiSSH3`, which are one file each on such a disk, and pip's list of the installed files names it twice. Nothing in a new release can change the list of the installed one, and without the mixed-case names they would stop working on Linux.
+- Revisit when: pip takes such names for one, or a script that updates a Mac fails on it.
+- Approved: chief's decision C1250, 2026-12-24 (not the user's words).
+
 ### `pip3 uninstall cas-toolbox` removes the commands and leaves the tools
 - Kind: known limitation
 - What the operator sees: `pip3 uninstall cas-toolbox` removes all 17 commands and leaves the nine tools installed. A plain `pip install multiCMD` then does nothing; `pip3 install -U --force-reinstall --no-deps multiCMD`, and the same for each other tool, brings its commands back. 2026.45.3 does the same.
