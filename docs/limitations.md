@@ -22,7 +22,7 @@ Approved known limitations and deferrals. Reviewers: read this first, and don't 
 - The way out: upgrade with `uv pip install -U`. Or remove the file that the message names and run the same command again, for each file that it names (five for cas-toolbox).
 - Why: the packages install `tsvz` and `TSVZ`, `multissh3` and `multiSSH3`, which are one file each on such a disk, and pip's list of the installed files names it twice. Nothing in a new release can change the list of the installed one, and without the mixed-case names they would stop working on Linux.
 - Revisit when: pip takes such names for one, or a script that updates a Mac fails on it.
-- Approved: chief's decision C1250, 2026-12-24 (not the user's words), on what was known up to pip 26.2; asked again as QC2.
+- Approved: chief's decision C1250, 2026-12-24 (not the user's words), on what was known up to pip 26.2; replaced the same day by C1263: a second wheel for macOS from the next release on, with which this entry shrinks to one last removal by hand.
 
 ### `pip3 uninstall cas-toolbox` removes the commands and leaves the tools
 - Kind: known limitation
