@@ -170,6 +170,16 @@ those releases stops the same way, always naming `multicmd`. The installed relea
 working. Run `pip3 install -U pip` once (`pip3 install --user -U pip` for a user install),
 then upgrade as usual.
 
+On a Mac, `pip install -U` and `pip uninstall` of 2026.52.1 or earlier stop with `No such file
+or directory: .../bin/tsvz` (or `bin/multissh3`, `bin/multicmd`). Remove these three files from
+that `bin` folder, run `pip uninstall cas-toolbox multiSSH3 TSVZ multiCMD`, then
+`pip install cas-toolbox`: once, and again only if a later upgrade stops the same way. With
+pipx, run `pipx uninstall cas-toolbox` and install it again; uv upgrades without any of this.
+Later releases have a wheel for macOS without the mixed-case names: a Mac's usual disk takes
+`TSVZ` for `tsvz`, but on a case-sensitive volume only the lower-case names are there.
+`pip download` on a Mac fetches that wheel, which Linux refuses: for a Linux host, add
+`--only-binary=:all: --platform manylinux2014_x86_64`.
+
 With pip 10 or later, in a venv whose path has a space or is too long for the kernel's `#!`
 line, `multiCMD`, `multiSSH3` and `TSVZ` do not start (the error varies: "bad interpreter",
 `import: command not found`): use `multicmd`, `multissh3` and `tsvz`. With pip 9 no command

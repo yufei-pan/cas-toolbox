@@ -18,11 +18,11 @@ Approved known limitations and deferrals. Reviewers: read this first, and don't 
 
 ### On a Mac, `pip` stops at an upgrade or an uninstall
 - Kind: known limitation
-- What the operator sees: On a Mac's usual disk, `pip install -U cas-toolbox` (or `multissh3`, `tsvz`, `multicmd`) and `pip uninstall` end with `No such file or directory: .../bin/tsvz` (or `bin/multissh3`, `bin/multicmd`). With pip 26.3 and later every run does, and the old version stays; for cas-toolbox some tools are upgraded and the others not. Up to pip 26.2 the failed run had removed the file, so that the same command went through when it was run again (up to four times for cas-toolbox).
-- The way out: upgrade with `uv pip install -U`. Or remove the file that the message names and run the same command again, for each file that it names (five for cas-toolbox).
-- Why: the packages install `tsvz` and `TSVZ`, `multissh3` and `multiSSH3`, which are one file each on such a disk, and pip's list of the installed files names it twice. Nothing in a new release can change the list of the installed one, and without the mixed-case names they would stop working on Linux.
+- What the operator sees: On a Mac's usual disk, `pip install -U` and `pip uninstall` of a release without a macOS wheel end with `No such file or directory: .../bin/tsvz` (or `bin/multissh3`, `bin/multicmd`), with pip 26.3 and later on every run. Those are cas-toolbox 2026.52.1 and earlier, multiSSH3 6.87, TSVZ 5.27 and multiCMD 1.83 and earlier. From a release with that wheel, both go through. cas-toolbox stops once more at the upgrade in which a pinned tool gets its first one.
+- The way out, once: remove `tsvz`, `multissh3` and `multicmd` from the folder that the message names, run `pip uninstall cas-toolbox multiSSH3 TSVZ multiCMD`, and install again. For a tool installed alone, remove the file that the message names and run the same command again. With pipx, uninstall and install: `pipx reinstall` leaves `tsvz`, `multissh3` and `multicmd` out until it is run a second time. `uv` upgrades as it is.
+- Why: those releases install `tsvz` and `TSVZ`, `multissh3` and `multiSSH3`, `multicmd` and `multiCMD`, which are one file each on such a disk, and pip's list of the installed files names it twice. Nothing in a new release can change the list of the installed one.
 - Revisit when: pip takes such names for one, or a script that updates a Mac fails on it.
-- Approved: chief's decision C1250, 2026-12-24 (not the user's words), on what was known up to pip 26.2; replaced the same day by C1263: a second wheel for macOS from the next release on, with which this entry shrinks to one last removal by hand.
+- Approved: chief's decision C1250, 2026-12-24 (not the user's words), on what was known up to pip 26.2; C1263 of the same day, a second wheel for macOS, left this part of it.
 
 ### `pip3 uninstall cas-toolbox` removes the commands and leaves the tools
 - Kind: known limitation
