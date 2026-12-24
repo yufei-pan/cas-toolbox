@@ -174,7 +174,7 @@ On a Mac, `pip3 install -U` and `pip3 uninstall` of 2026.52.1 or earlier stop wi
 or directory: .../bin/tsvz` (or `bin/multissh3`, `bin/multicmd`). Delete `tsvz`, `multissh3` and
 `multicmd` from that `bin` folder, run `pip3 uninstall cas-toolbox multiSSH3 TSVZ multiCMD`, then
 `pip3 install cas-toolbox`; do the same if a later upgrade stops this way. With pipx, uninstall
-and install again; uv upgrades as usual. Later releases have a wheel for macOS without the files
+and install again; uv upgrades as usual. Later releases have a wheel for macOS (pip 21 and later take it) without the files
 `TSVZ`, `multiSSH3` and `multiCMD`: these names still work on a Mac's usual disk, but not on a
 case-sensitive one.
 
