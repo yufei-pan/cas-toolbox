@@ -170,15 +170,13 @@ those releases stops the same way, always naming `multicmd`. The installed relea
 working. Run `pip3 install -U pip` once (`pip3 install --user -U pip` for a user install),
 then upgrade as usual.
 
-On a Mac, `pip install -U` and `pip uninstall` of 2026.52.1 or earlier stop with `No such file
-or directory: .../bin/tsvz` (or `bin/multissh3`, `bin/multicmd`). Remove these three files from
-that `bin` folder, run `pip uninstall cas-toolbox multiSSH3 TSVZ multiCMD`, then
-`pip install cas-toolbox`: once, and again only if a later upgrade stops the same way. With
-pipx, run `pipx uninstall cas-toolbox` and install it again; uv upgrades without any of this.
-Later releases have a wheel for macOS without the mixed-case names: a Mac's usual disk takes
-`TSVZ` for `tsvz`, but on a case-sensitive volume only the lower-case names are there.
-`pip download` on a Mac fetches that wheel, which Linux refuses: for a Linux host, add
-`--only-binary=:all: --platform manylinux2014_x86_64`.
+On a Mac, `pip3 install -U` and `pip3 uninstall` of 2026.52.1 or earlier stop with `No such file
+or directory: .../bin/tsvz` (or `bin/multissh3`, `bin/multicmd`). Delete `tsvz`, `multissh3` and
+`multicmd` from that `bin` folder, run `pip3 uninstall cas-toolbox multiSSH3 TSVZ multiCMD`, then
+`pip3 install cas-toolbox`; do the same if a later upgrade stops this way. With pipx, uninstall
+and install again; uv upgrades as usual. Later releases have a wheel for macOS without the files
+`TSVZ`, `multiSSH3` and `multiCMD`: these names still work on a Mac's usual disk, but not on a
+case-sensitive one.
 
 With pip 10 or later, in a venv whose path has a space or is too long for the kernel's `#!`
 line, `multiCMD`, `multiSSH3` and `TSVZ` do not start (the error varies: "bad interpreter",
@@ -211,10 +209,10 @@ Every command supports `--help` / `-h` and `-V` / `--version`, except
 
 ```bash
 hpcp -V && mcmd -V && mssh3 -V && iotest -V && statbtrfs -V \
-  && TSVZ -V && statblk -V && firewatcher -V
+  && tsvz -V && statblk -V && firewatcher -V
 ```
 
-`cas-toolbox` itself exposes no command — it is a dependency bundle only.
+There is no command named `cas-toolbox`: it bundles the tools above and their commands.
 
 From a checkout that has the nine upstream repositories side by side,
 `getCASVersions.sh` prints every tool's version at once:
