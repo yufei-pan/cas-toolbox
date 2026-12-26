@@ -16,7 +16,7 @@ dependencies = [
     "simple-iotest==3.73.0",
     "statbtrfs==0.55",
     "tee-logger==6.59",
-    "tsvz==5.29",
+    "tsvz==5.30",
     "statblk==1.73",
     "firewatcher==1.84",
 ]
