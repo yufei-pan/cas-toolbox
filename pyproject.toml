@@ -10,7 +10,7 @@ description = "Cluster Automation Scripts Toolbox"
 readme = "README.md"
 requires-python = ">=3.6"
 dependencies = [
-    "hpcp==10.05",
+    "hpcp==10.06",
     "multicmd==1.85",
     "multissh3==6.90",
     "simple-iotest==3.73.0",
