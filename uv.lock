@@ -25,7 +25,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "firewatcher", specifier = "==1.84" },
-    { name = "hpcp", specifier = "==10.6" },
+    { name = "hpcp", specifier = "==10.8" },
     { name = "multicmd", specifier = "==1.85" },
     { name = "multissh3", specifier = "==6.90" },
     { name = "simple-iotest", specifier = "==3.73.0" },
@@ -46,14 +46,14 @@ wheels = [
 
 [[package]]
 name = "hpcp"
-version = "10.6"
+version = "10.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "xxhash", marker = "python_full_version >= '3.7'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/e7/7031912fdb865e8668e7c4f2d58bbe59a20787cc2d320db9891517790876/hpcp-10.6.tar.gz", hash = "sha256:ca816b4bbf59e8f3ab98d4041552502e33a0448395da2a782ffcc374a2a9bba3", size = 1094039, upload-time = "2026-12-26T14:12:25.516Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/22/41/c5c2a5efdb1e64c21bd860c7cc7d1f6df90a5504a0d61d4699aa193ce7e8/hpcp-10.8.tar.gz", hash = "sha256:9bcd2690815fb5e08b05b8c003496a9fdda3849c570b1de0fd2aca6015b44ef9", size = 1146081, upload-time = "2026-12-27T05:36:20.348Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f4/a3/02e7f6de65a6a210086235d6bfbc0869bb80ce111cff097d86e9b815532c/hpcp-10.6-py3-none-any.whl", hash = "sha256:fd3551ad3b9d05343c0acbf76a084bb2d8054ad85cb134f84d7abecd576f8fc7", size = 403656, upload-time = "2026-12-26T14:12:24.282Z" },
+    { url = "https://files.pythonhosted.org/packages/c8/63/75425eeacea814808160fe15b38c72e89f1a4ec51af82bb62796efb41d3a/hpcp-10.8-py3-none-any.whl", hash = "sha256:8101dcc18a532375bfb5611df9bd2e651816596a8084848257f2343272cc4134", size = 416456, upload-time = "2026-12-27T05:36:18.637Z" },
 ]
 
 [[package]]
